@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cheer Up Poonam!</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<canvas id="confetti-canvas"></canvas>
+
+<div class="container">
+
+  <h1>Hey, PAGGLI ☀️</h1>
+  <p class="subtitle">This page exists only to make you smile.</p>
+
+  <!-- GALLERY -->
+  <div class="gallery">
+    <div class="photo-card secret-click">
+      <video autoplay loop muted playsinline>
+        <source src="https://media.tenor.com/9N6J8z9h7EAAAAAC/cute-cat.mp4" type="video/mp4">
+      </video>
+    </div>
+
+    <div class="photo-card">
+      <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?q=80&w=300&auto=format&fit=crop">
+    </div>
+  </div>
+
+  <!-- ACROSTIC -->
+  <div class="acrostic-box">
+    <div class="line" style="animation-delay:0.4s"><span class="highlight">P</span>ure</div>
+    <div class="line" style="animation-delay:0.8s"><span class="highlight">O</span>riginal</div>
+    <div class="line" style="animation-delay:1.2s"><span class="highlight">O</span>ne of a kind</div>
+    <div class="line" style="animation-delay:1.6s"><span class="highlight">N</span>ever give up</div>
+    <div class="line" style="animation-delay:2.0s"><span class="highlight">A</span>mazing</div>
+    <div class="line" style="animation-delay:2.4s"><span class="highlight">M</span>emorable</div>
+  </div>
+
+  <p class="quote">“Construct a friendly relationship with your body.”</p>
+
+  <button class="cheer-btn" onclick="triggerSurprise()">Press at your RISK 🤗</button>
+
+  <p class="clue">Some surprises respond to curiosity, not force.</p>
+
+</div>
+
+<!-- POPUP -->
+<div id="popup-overlay" class="popup-overlay">
+  <div class="popup-content">
+    <div class="close-btn" onclick="closePopup()">×</div>
+
+    <video id="popupVideo" autoplay loop muted playsinline></video>
+    <h2 id="popupMessage"></h2>
+  </div>
+</div>
+
+<!-- SECRET PAGE -->
+<div id="secret-page" class="secret-page">
+  <h2>You noticed 🧡</h2>
+  <p>This page appears only when you pay attention.</p>
+  <button onclick="closeSecret()">Go back</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
