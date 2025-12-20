@@ -57,6 +57,7 @@ function triggerSurprise() {
   popupMessage.innerText = messages[Math.floor(Math.random()*messages.length)];
   popupVideo.src = videos[Math.floor(Math.random()*videos.length)];
   popupVideo.load();
+  popupVideo.play().catch(()=>{});
   popupOverlay.classList.add('active');
 }
 
